@@ -268,6 +268,12 @@
         "paragraphs": [
           "The official download section lists desktop ZIP builds and an Android APK. Select the file that itch.io identifies for your operating system and follow any instructions supplied with that build. Return to the same page for current files instead of relying on an installer copied into an unrelated guide."
         ],
+        "links": [
+          {
+            "slug": "download",
+            "label": "Need the Android APK or desktop build? See the download guide."
+          }
+        ],
         "subsections": [
           {
             "heading": "Windows",

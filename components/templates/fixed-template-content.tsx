@@ -2,9 +2,9 @@ import type { ScreenshotItem } from "@/config/types";
 import { siteConfig } from "@/config/site";
 import { assetPath } from "@/lib/urls";
 
-export function OfficialPlayLink() {
+export function OfficialPlayLink({ label = "Play on itch.io" }: { label?: string }) {
   if (!siteConfig.game.officialUrl) return null;
-  return <a className="btn primary" href={siteConfig.game.officialUrl} rel="noopener noreferrer">Play on itch.io <span aria-hidden="true">↗</span></a>;
+  return <a className="btn primary" href={siteConfig.game.officialUrl} rel="noopener noreferrer">{label} <span aria-hidden="true">↗</span></a>;
 }
 
 export function GameFigures({ screenshots }: { screenshots: ScreenshotItem[] }) {

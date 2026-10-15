@@ -1,0 +1,112 @@
+{
+  "enabled": true,
+  "slug": "download",
+  "pageType": "guide",
+  "navLabel": "Download",
+  "title": "I Can Smell You From Here Download – Android APK & PC",
+  "description": "Download I Can Smell You From Here for Android, Windows or Linux, or play in your browser. Find the official itch.io builds and current platform options.",
+  "keywords": ["i can smell you from here download", "i can smell you from here apk", "i can smell you from here android", "i can smell you from here mobile"],
+  "primaryKeyword": "i can smell you from here download",
+  "secondaryKeywords": ["i can smell you from here game download", "i can smell you from here download apk", "download i can smell you from here", "i can smell you from here windows", "i can smell you from here linux"],
+  "searchIntent": "Official game download and platform installation",
+  "priority": "P0",
+  "navVisible": true,
+  "factsStatus": "verified",
+  "lastReviewed": "2026-10-15",
+  "hero": {
+    "eyebrow": "Official downloads · Android APK & desktop",
+    "heading": "I Can Smell You From Here Download",
+    "lead": "Get I Can Smell You From Here from catproblem9735’s official itch.io page. It offers Windows and Linux desktop downloads, an official Android APK, and browser / HTML5 play without installing. Use the creator’s listing for the game files rather than unofficial APK mirrors."
+  },
+  "relatedSlugs": ["where-to-play", "controls", "guide", "endings"],
+  "sections": [
+    {
+      "id": "official-download",
+      "heading": "Official I Can Smell You From Here Download",
+      "paragraphs": [
+        "The official download source is the game’s itch.io listing, published by its developer, catproblem9735. Open that page and scroll to its Download section for the available files. The same listing also contains the browser player, so you can choose how to start before downloading anything.",
+        "This is an independent download guide; the game files stay on the creator’s page. You do not need a mirror, a repackaged installer or a separate download manager from this site. When comparing search results for the game, check that the download destination is catproblem9735’s itch.io listing."
+      ],
+      "table": {
+        "caption": "Official platform options — checked October 15, 2026",
+        "columns": ["Platform", "Available option", "Where to start"],
+        "rows": [
+          ["Browser / HTML5", "Play without installing", "Run game on the official itch.io page"],
+          ["Windows", "Official desktop ZIP download", "Choose the Windows build on itch.io"],
+          ["Linux", "Official desktop ZIP download", "Choose the Linux build on itch.io"],
+          ["Android", "Official APK", "Choose the Android file on itch.io"]
+        ]
+      },
+      "externalLinks": [{"label": "Open the official itch.io downloads", "href": "https://catproblem9735.itch.io/i-can-smell-you-from-here"}]
+    },
+    {
+      "id": "android-download",
+      "heading": "Download I Can Smell You From Here on Android",
+      "paragraphs": [
+        "Yes, there is an official I Can Smell You From Here APK. The creator introduced the Android port in the mobile-port update, and the APK is available through the official itch.io listing. For mobile installation on Android, choose that file from the creator instead of a third-party APK website.",
+        "Follow these steps on the Android device you want to use. Read your device’s installation prompts and any instructions supplied by the creator. If installation is blocked or the file will not open, check the message before proceeding; you can return to the official page for download details."
+      ],
+      "steps": [
+        {"heading": "Open the official page", "description": "Visit catproblem9735’s I Can Smell You From Here listing on itch.io."},
+        {"heading": "Choose the Android APK", "description": "Find the Download section and select the file identified for Android."},
+        {"heading": "Download to your device", "description": "Save the APK to the Android phone or tablet you intend to play on."},
+        {"heading": "Follow the installation prompts", "description": "Open the downloaded file and follow the normal Android device prompts to install it."}
+      ],
+      "externalLinks": [{"label": "Get the official Android APK on itch.io", "href": "https://catproblem9735.itch.io/i-can-smell-you-from-here"}]
+    },
+    {
+      "id": "desktop-download",
+      "heading": "Download for Windows and Linux",
+      "paragraphs": [
+        "The official listing includes Windows and Linux desktop versions as ZIP downloads. Open the creator’s itch.io page, locate its Download section and choose the build marked for your operating system. A Windows download and a Linux download are separate choices; select the platform you will actually use.",
+        "After downloading, extract the desktop ZIP and follow any instructions included with the build. Keep the extracted files together. For a later update, return to the same official listing and read the creator’s notes before replacing your copy. Use the current file labels on itch.io to identify the right build."
+      ]
+    },
+    {
+      "id": "browser-play",
+      "heading": "Play in Your Browser Without Downloading",
+      "paragraphs": [
+        "An HTML5 version is available on the official itch.io page. Choose Run game there if you want to try the visual novel without installing a desktop build or Android APK. Browser play is an alternative to downloading, with no game file to select first."
+      ],
+      "externalLinks": [{"label": "Play in Browser", "href": "https://catproblem9735.itch.io/i-can-smell-you-from-here"}],
+      "links": [{"slug": "where-to-play", "label": "See every current platform and availability option"}]
+    },
+    {
+      "id": "steam-availability",
+      "heading": "Is I Can Smell You From Here on Steam?",
+      "paragraphs": [
+        "The creator’s current platform list includes HTML5, Windows, Linux and Android. It does not list an official Steam release. For a game download today, use the creator’s itch.io listing. A downloadable Windows build does not by itself mean there is a Steam edition, and the current list does not rule out future announcements."
+      ]
+    },
+    {
+      "id": "ios-availability",
+      "heading": "Is There an iPhone or iOS Version?",
+      "paragraphs": [
+        "The current official listing does not include an iPhone or iOS build. The Android APK is the official Android option; its availability does not imply an iOS release. If you are looking for a mobile download, check the platform before choosing a file: an APK is not an iPhone installer."
+      ]
+    },
+    {
+      "id": "after-downloading",
+      "heading": "What to Do After Downloading",
+      "paragraphs": [
+        "Once you have the right build, use the controls guide for inputs and the gameplay guide for help progressing. The endings guide is useful when you are ready to compare outcomes after a run. If you want the premise before starting, return to the game overview."
+      ],
+      "links": [
+        {"slug": "controls", "label": "Need controls?", "description": "Check dialogue inputs and choice confirmation."},
+        {"slug": "guide", "label": "Need help progressing?", "description": "Get practical guidance for playing and replaying."},
+        {"slug": "endings", "label": "Looking for all endings?", "description": "Explore the ending structure when you are ready."},
+        {"slug": "", "label": "Game overview", "description": "Read the premise and content warning before starting."}
+      ]
+    }
+  ],
+  "faq": [
+    {"question": "Where can I download I Can Smell You From Here?", "answer": "Use catproblem9735’s official itch.io game page. Its Download section provides the Windows, Linux and Android files. This guide links to the creator and does not host or mirror the game."},
+    {"question": "Is there an official I Can Smell You From Here APK?", "answer": "Yes. The official Android APK is available on the creator’s itch.io listing. Choose the Android file there rather than an APK copied to a third-party mirror."},
+    {"question": "Can I download I Can Smell You From Here on Android?", "answer": "Yes. Open the official itch.io listing on your Android device, choose the APK, download it and follow the device’s normal installation prompts."},
+    {"question": "Is I Can Smell You From Here available on Windows?", "answer": "Yes. The creator lists an official Windows desktop download on itch.io. Select the Windows ZIP and follow the instructions supplied with that build."},
+    {"question": "Is there a Linux version?", "answer": "Yes. Linux is listed among the official platforms. Choose the Linux desktop download in the creator’s itch.io Download section."},
+    {"question": "Can I play without downloading it?", "answer": "Yes. The official itch.io page offers an HTML5 browser version. Open the page and choose Run game to try it without installing a downloaded build."},
+    {"question": "Is I Can Smell You From Here on Steam?", "answer": "The current creator listing does not list an official Steam release. It lists HTML5, Windows, Linux and Android; itch.io is the official source for the available builds."},
+    {"question": "Is there an iOS version?", "answer": "The current official platform list does not include iOS. The Android APK does not provide an iPhone version, and the listing does not announce an iOS build."}
+  ]
+}

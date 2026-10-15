@@ -3,13 +3,14 @@ import assert from 'node:assert/strict';
 
 const site = JSON.parse(readFileSync('content/generated/site.json', 'utf8'));
 const home = JSON.parse(readFileSync('content/generated/home.json', 'utf8'));
-const pages = [home, ...JSON.parse(readFileSync('content/generated/pages.json', 'utf8'))];
+const download = JSON.parse(readFileSync('content/generated/download.json', 'utf8'));
+const pages = [home, ...JSON.parse(readFileSync('content/generated/pages.json', 'utf8')), download];
 const origin = 'https://i-can-smell-you-from-here.github.io/';
 const decode = text => text.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const visible = html => decode(html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 const titles = new Set(), descriptions = new Set();
 const results = [];
-assert.equal(pages.length, 6);
+assert.deepEqual(pages.map(page => page.slug), ['', 'endings', 'where-to-play', 'idimya', 'controls', 'guide', 'download']);
 assert.equal(site.hosting.basePath, '');
 assert.equal(site.readyForLaunch, true);
 for (const page of pages) {
@@ -40,7 +41,7 @@ for (const page of pages) {
   assert.equal((html.match(/<footer\b/g) ?? []).length, 1, 'Duplicate footer');
   const header = html.match(/<header\b[^>]*>([\s\S]*?)<\/header>/)?.[1] ?? '';
   const footer = html.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/)?.[1] ?? '';
-  for (const slug of ['endings','where-to-play','idimya','controls','guide']) {
+  for (const slug of ['endings','where-to-play','idimya','controls','guide','download']) {
     assert.ok(header.includes(`href="/${slug}/"`), `Header missing ${slug}`);
     assert.ok(footer.includes(`href="/${slug}/"`), `Footer missing ${slug}`);
   }
@@ -49,7 +50,7 @@ for (const page of pages) {
   }
   const sectionCheck = section => {
     assert.ok(body.includes(`id="${section.id}"`), `Missing section ${section.id}`);
-    const strings = [section.heading,section.eyebrow,section.intro,...(section.paragraphs ?? []),...(section.steps ?? []).flatMap(step => [step.heading,step.description]),...(section.links ?? []).flatMap(link => [link.label,link.description])].filter(Boolean);
+    const strings = [section.heading,section.eyebrow,section.intro,...(section.paragraphs ?? []),...(section.steps ?? []).flatMap(step => [step.heading,step.description]),...(section.links ?? []).flatMap(link => [link.label,link.description]),...(section.externalLinks ?? []).map(link => link.label)].filter(Boolean);
     for (const str of strings) assert.ok(text.includes(str.replace(/\s+/g,' ')), `Dropped content: ${str.slice(0,80)}`);
     const tableCheck = table => {
       if (!table) return;
@@ -73,15 +74,32 @@ for (const page of pages) {
   for (const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     const data = JSON.parse(match[1]);
     assert.ok(!/"(?:genre|name)":""/.test(JSON.stringify(data)));
-    if (data['@type'] === 'FAQPage') assert.equal(data.mainEntity.length, page.faq.length);
+    if (data['@type'] === 'FAQPage') assert.deepEqual(data.mainEntity.map(item => ({question: item.name, answer: item.acceptedAnswer.text})), page.faq);
     if (data['@type'] === 'BreadcrumbList') assert.equal(data.itemListElement.at(-1).name,page.navLabel);
   }
   const words = text.match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g)?.length ?? 0;
+  if (page.slug === 'download') {
+    const hero = html.match(/<section class="inner-hero">([\s\S]*?)<\/section>/)?.[1] ?? '';
+    assert.ok(hero.includes('Download on itch.io'));
+    assert.ok(hero.includes(`href="${site.game.officialUrl}"`));
+    for (const platform of ['Windows', 'Linux', 'Android', 'HTML5']) assert.ok(visible(hero).includes(platform));
+    for (const match of body.matchAll(/href="(https?:[^\"]+)"/g)) {
+      const target = new URL(decode(match[1]));
+      assert.equal(target.hostname, 'catproblem9735.itch.io', 'Download page must use official creator links');
+    }
+    for (const slug of ['', 'where-to-play', 'controls', 'guide', 'endings']) assert.ok(body.includes(`href="/${slug ? `${slug}/` : ''}"`));
+    assert.ok(text.includes('I Can Smell You From Here Download FAQ'));
+    assert.ok(text.includes('Android APK') && text.includes('iOS') && text.includes('Steam'));
+  }
+  for (const match of html.matchAll(/(?:src|href)="([^\"]+)"/g)) {
+    const target = decode(match[1]);
+    if (target.startsWith('/') && !target.endsWith('/') && !target.includes('#')) assert.ok(existsSync(`out${target}`), `Missing asset ${target}`);
+  }
   results.push({slug:page.slug || '/',title,titleCharacters:title.length,description,descriptionCharacters:description.length,h1:page.hero.heading,canonical,visibleWords:words});
 }
 const sitemap = readFileSync('out/sitemap.xml','utf8');
-for (const result of results) assert.ok(sitemap.includes(`<loc>${result.canonical}</loc>`));
-assert.equal((sitemap.match(/<loc>/g) ?? []).length,6);
+for (const result of results) assert.equal(sitemap.split(`<loc>${result.canonical}</loc>`).length - 1, 1);
+assert.equal((sitemap.match(/<loc>/g) ?? []).length,7);
 const robots = readFileSync('out/robots.txt','utf8');
 assert.ok(robots.includes('Allow: /') && !robots.includes('Disallow: /'));
 assert.ok(robots.includes(`Sitemap: ${origin}sitemap.xml`));
@@ -118,5 +136,5 @@ if (/^G-[A-Z0-9]+$/.test(measurementId)) {
   }
   console.log('Google tag QA passed: one loader and initializer in the static head of every exported HTML page.');
 }
-console.log('SEO QA passed: all six pages, rich content, navigation, anchors, metadata, schema, sitemap and robots.');
+console.log('SEO QA passed: all seven pages, rich content, navigation, anchors, metadata, schema, sitemap and robots.');
 console.log(JSON.stringify(results,null,2));

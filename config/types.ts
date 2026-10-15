@@ -156,6 +156,7 @@ export interface PageSection {
   paragraphs?: string[];
   subsections?: Subsection[];
   links?: InternalLink[];
+  externalLinks?: Array<{ label: string; href: string }>;
   steps?: Array<{ heading: string; description: string }>;
   table?: DataTable;
 }

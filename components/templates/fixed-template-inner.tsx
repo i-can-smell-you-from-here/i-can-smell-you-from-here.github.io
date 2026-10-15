@@ -11,6 +11,7 @@ import { GameFigures, OfficialPlayLink, OfficialReferences } from "./fixed-templ
 
 export function FixedTemplateInner({ page }: { page: SeoPageDefinition }) {
   const legal = page.pageType === "legal";
+  const download = page.slug === "download";
   return <>
     <JsonLd data={pageSchemas(page)} />
     <main className="wrap portal-content">
@@ -19,11 +20,12 @@ export function FixedTemplateInner({ page }: { page: SeoPageDefinition }) {
         {page.hero.eyebrow ? <p className="eyebrow">{page.hero.eyebrow}</p> : null}
         <h1>{page.hero.heading}</h1><p className="lead">{page.hero.lead}</p>
         {page.slug === "where-to-play" ? <div className="actions"><OfficialPlayLink /></div> : null}
+        {download ? <div className="actions"><OfficialPlayLink label="Download on itch.io" /></div> : null}
       </section>
       <ResponsiveBanner />
       <div className="layout">
         <article className="portal-body"><PageSections sections={page.sections} withEarlyNativeAd /><GameFigures screenshots={page.screenshots ?? []} />
-          {page.faq?.length ? <Faq items={page.faq} /> : null}
+          {page.faq?.length ? <Faq items={page.faq} heading={download ? "I Can Smell You From Here Download FAQ" : undefined} /> : null}
           <div id="related"><RelatedPages pages={getRelatedPages(page)} /></div>
           {!legal ? <OfficialReferences controls={page.slug === "controls" || page.slug === "endings" || page.slug === "guide"} character={page.slug === "idimya" || page.slug === "endings"} saves={page.slug === "guide"} /> : null}
         </article>

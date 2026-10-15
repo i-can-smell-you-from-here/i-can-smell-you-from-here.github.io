@@ -54,6 +54,9 @@ export function PageSections({ sections, withEarlyNativeAd = false }: { sections
           ) : null}
 
           {section.table ? <DataTable table={section.table} /> : null}
+          {section.externalLinks?.length ? <div className="actions">
+            {section.externalLinks.map((link) => <a key={link.href} className="btn secondary" href={link.href} rel="noopener noreferrer">{link.label}<span aria-hidden="true">↗</span></a>)}
+          </div> : null}
           {section === first && placement === "table" ? <NativeAdSlot /> : null}
 
           {section.links?.length ? (
