@@ -10,7 +10,10 @@ const decode = text => text.replace(/&amp;/g, '&').replace(/&quot;/g, '"').repla
 const visible = html => decode(html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 const titles = new Set(), descriptions = new Set();
 const results = [];
-assert.deepEqual(pages.map(page => page.slug), ['', 'endings', 'where-to-play', 'idimya', 'controls', 'guide', 'download']);
+// Inner pages are added over time: check that the core pages are there instead of pinning the exact list.
+const slugs = pages.map(page => page.slug);
+assert.equal(new Set(slugs).size, slugs.length, 'Duplicate slugs');
+for (const slug of ['', 'endings', 'where-to-play', 'idimya', 'controls', 'guide', 'download']) assert.ok(slugs.includes(slug), `Missing core page ${slug || '/'}`);
 assert.equal(site.hosting.basePath, '');
 assert.equal(site.readyForLaunch, true);
 for (const page of pages) {
@@ -99,7 +102,7 @@ for (const page of pages) {
 }
 const sitemap = readFileSync('out/sitemap.xml','utf8');
 for (const result of results) assert.equal(sitemap.split(`<loc>${result.canonical}</loc>`).length - 1, 1);
-assert.equal((sitemap.match(/<loc>/g) ?? []).length,7);
+assert.equal((sitemap.match(/<loc>/g) ?? []).length,pages.length);
 const robots = readFileSync('out/robots.txt','utf8');
 assert.ok(robots.includes('Allow: /') && !robots.includes('Disallow: /'));
 assert.ok(robots.includes(`Sitemap: ${origin}sitemap.xml`));
@@ -136,5 +139,5 @@ if (/^G-[A-Z0-9]+$/.test(measurementId)) {
   }
   console.log('Google tag QA passed: one loader and initializer in the static head of every exported HTML page.');
 }
-console.log('SEO QA passed: all seven pages, rich content, navigation, anchors, metadata, schema, sitemap and robots.');
+console.log(`SEO QA passed: all ${pages.length} pages, rich content, navigation, anchors, metadata, schema, sitemap and robots.`);
 console.log(JSON.stringify(results,null,2));
