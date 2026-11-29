@@ -22,7 +22,9 @@
     "relatedSlugs": [
       "idimya",
       "controls",
-      "where-to-play"
+      "where-to-play",
+      "walkthrough",
+      "vegan"
     ],
     "sections": [
       {
@@ -236,7 +238,8 @@
     },
     "relatedSlugs": [
       "controls",
-      "endings"
+      "endings",
+      "itch"
     ],
     "sections": [
       {
@@ -425,7 +428,8 @@
     "relatedSlugs": [
       "endings",
       "where-to-play",
-      "controls"
+      "controls",
+      "idimiya"
     ],
     "sections": [
       {
@@ -572,7 +576,11 @@
     "relatedSlugs": [
       "endings",
       "where-to-play",
-      "idimya"
+      "idimya",
+      "walkthrough",
+      "itch",
+      "idimiya",
+      "vegan"
     ],
     "sections": [
       {
@@ -755,7 +763,11 @@
       "endings",
       "controls",
       "where-to-play",
-      "idimya"
+      "idimya",
+      "walkthrough",
+      "itch",
+      "idimiya",
+      "vegan"
     ],
     "sections": [
       {
@@ -965,5 +977,426 @@
         "answer": "The official game is on catproblem9735's itch.io page, with browser play and downloads. The where-to-play page collects the current platform details."
       }
     ]
+  },
+  {
+    "enabled": true,
+    "slug": "walkthrough",
+    "pageType": "guide",
+    "navLabel": "Walkthrough",
+    "title": "I Can Smell You From Here Walkthrough Guide (2026) – Tips",
+    "description": "I Can Smell You From Here Walkthrough explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam.",
+    "navVisible": true,
+    "hero": {
+      "heading": "I Can Smell You From Here Walkthrough Guide: How It Works & Best Tips",
+      "lead": "This I Can Smell You From Here walkthrough shows how to finish a first run, choose one answer to revisit, and see what changed. It gives you a way to explore different outcomes without following a spoiler-heavy list of replies. Read the dialogue before confirming a choice, and note the decision you most want to revisit. On a replay, change that answer while keeping your earlier replies the same where possible. The steps and comparison table below show what to note before the choice, after it, and at the end of the run.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "finish-a-first-run-before-testing-another-route",
+        "heading": "Finish a First Run Before Testing Another Route",
+        "paragraphs": [
+          "Your replies can steer the conversation in different directions and lead to different outcomes. For a spoiler-free first run, choose what you actually want to say rather than trying to guess which reply leads to a particular ending. If a choice makes you curious about another option, flag it and keep going. You don't need to restart as soon as you wonder what the other answer would have done."
+        ],
+        "intro": "On desktop, tap Enter or Space, or click the left mouse button to move through the opening dialogue. When replies appear, pick the one you want, then hold to confirm it. Advancing a line takes a press; committing to a reply takes a hold. Once the conversation resumes, read the next line before advancing again.",
+        "table": {
+          "caption": "I Can Smell You From Here Walkthrough at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Finish a First Run Before Testing Another Route",
+              "On desktop, tap Enter or Space, or click the left mouse button to move through the opening dialogue."
+            ],
+            [
+              "Reread the Conversation Before Committing to a Reply",
+              "If a reply feels hard to judge because you missed a line, check the recent dialogue on desktop before you confirm."
+            ],
+            [
+              "Change One Answer to Test a Different Route",
+              "Pick a decision you can recognize by the question or by a distinctive phrase in your original reply."
+            ],
+            [
+              "Compare the Dialogue, Ending, and Final Evaluation",
+              "Put your first run and one replay side by side."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "reread-the-conversation-before-committing-to-a-reply",
+        "heading": "Reread the Conversation Before Committing to a Reply",
+        "paragraphs": [
+          "The controls guide covers how to open recent history and what you can review there. Use history to reread the exchange, not as an undo button for an answer you’ve already confirmed."
+        ],
+        "intro": "If a reply feels hard to judge because you missed a line, check the recent dialogue on desktop before you confirm. Start with the line that prompted the choice. What sounds like a change of subject on its own might be a direct response to what Idimya just said."
+      },
+      {
+        "id": "change-one-answer-to-test-a-different-route",
+        "heading": "Change One Answer to Test a Different Route",
+        "paragraphs": [
+          "Start a fresh run and match your earlier replies as closely as you can. When you reach the question you picked, check that the prompt and the alternative you want are both there before choosing it. If you reach a different prompt before your planned switch, don’t substitute a roughly similar choice. Continue for the surprise if you like, but treat it as a separate run rather than a test of the answer you meant to change.",
+          "After the switch, use your original replies wherever they still fit. If the conversation gives you a different set of options, choose from what’s on screen and keep in mind that the later decision differs too. Changing several replies on purpose makes it harder to tell which one mattered: if the run turns out differently, you won’t know which change to try again.",
+          "Treat the replay as a comparison, not a shortcut to a specific ending. If it goes much the same way, that only tells you what happened with this set of replies. For another clean comparison, go back to your first run’s choices and try a different decision instead of adding another change to the replay."
+        ],
+        "intro": "Pick a decision you can recognize by the question or by a distinctive phrase in your original reply. If you remember hesitating between two options, that’s a good place to start: you already know which alternative you want to try. If you can’t remember what you picked, use a different decision rather than risk repeating the original answer by accident."
+      },
+      {
+        "id": "compare-the-dialogue-ending-and-final-evaluation",
+        "heading": "Compare the Dialogue, Ending, and Final Evaluation",
+        "paragraphs": [
+          "Read across each row after the replay rather than judging the whole run by the first new line. If the dialogue changes but the ending matches, you saw a different exchange, not a new ending. If only the evaluation changes, record it as an evaluation difference. For a breakdown of the individual outcomes, see the endings guide."
+        ],
+        "intro": "Put your first run and one replay side by side. Give each run its own column in your notes, and use the four checks below as rows. Keep the ending and the psychological evaluation separate: a change in the evaluation is worth recording even when the story ends the same way."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I follow the walkthrough in a browser?",
+        "answer": "Start with the browser version on the developer’s itch.io page if you prefer not to install the game. The same listing offers downloads for Windows, Linux, and Android. The where-to-play guide points you to the official listing and helps you choose the right version for your device."
+      },
+      {
+        "question": "Do I need a mouse to advance dialogue on desktop?",
+        "answer": "Enter and Space both advance dialogue on desktop, so you can read through the conversation without reaching for the mouse. Left-click performs the same advance action if you prefer it. These inputs move the text forward; at a reply prompt, selecting an answer and confirming it are separate actions."
+      },
+      {
+        "question": "Where can I read about all five endings?",
+        "answer": "The creator lists five endings, and the endings guide is the place to look for outcome details. It discusses Prey, being spared, attraction, and the hidden pacifist direction, so save it for after your first run if you want to avoid spoilers. It does not provide a reply-by-reply script."
+      }
+    ],
+    "relatedSlugs": [
+      "guide",
+      "controls",
+      "endings"
+    ],
+    "lastReviewed": "2026-11-29",
+    "keywords": [
+      "i can smell you from here walkthrough"
+    ],
+    "primaryKeyword": "i can smell you from here walkthrough",
+    "secondaryKeywords": [],
+    "searchIntent": "Walkthrough matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
+    "priority": "P2",
+    "factsStatus": "verified"
+  },
+  {
+    "enabled": true,
+    "slug": "itch",
+    "pageType": "guide",
+    "navLabel": "Itch",
+    "title": "I Can Smell You From Here Itch Explained (2026) – Mechanics",
+    "description": "Itch in I Can Smell You From Here on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Includes full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "I Can Smell You From Here Itch Explained: Mechanics, Tips & Mistakes",
+      "lead": "I Can Smell You From Here itch is the developer’s official itch.io listing, where you can start the game in a browser or use the available downloads. Itch does not add a separately documented stat or progression system. Your conversation choices shape the outcome, while the end-of-run psychological evaluation helps compare routes. The sections below explain the date structure, the confirmed five-ending framework, practical ways to test choices, and the mistakes that make route tracking harder.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "how-itch-works-in-i-can-smell-you-from-here",
+        "heading": "How Itch Works in I Can Smell You From Here",
+        "paragraphs": [
+          "The date moves forward through dialogue. Read what Idimya says, then choose how to answer when the game gives you options. Those answers are part of the story you tell her, not just different ways to advance the same scene. Different choices over the course of the conversation can lead to different outcomes. When you're deciding what to say, read each option as something Idimya will hear rather than as a label for the ending you want.",
+          "A useful way to weigh a reply is to separate two questions: what did Idimya just ask, and what would this answer tell her about you? An option can sound like a good first-date answer without being the one you'd choose when survival is on the line. That's the tension behind the dialogue choices: you're deciding how to handle this particular date, not how to progress on itch.io."
+        ],
+        "intro": "Itch.io is where you open I Can Smell You From Here. Once the game starts, your first-ever dating-app match brings you face to face with Idimya. Making a good impression would be enough on an ordinary first date, but Idimya is a monster who preys on humans. Here, what you tell your date matters for more than whether she likes you: getting through the encounter alive is also at stake.",
+        "table": {
+          "caption": "I Can Smell You From Here Itch at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How Itch Works in I Can Smell You From Here",
+              "Itch.io is where you open I Can Smell You From Here."
+            ],
+            [
+              "Key Mechanics and Numbers Confirmed for the Itch.io Version",
+              "The creator lists five endings for I Can Smell You From Here."
+            ],
+            [
+              "The Best Way to Use the Itch.io Listing and Test a Route",
+              "Find I Can Smell You From Here on itch.io and check that the listing is under the developer’s account."
+            ],
+            [
+              "Tips From Experienced Players for Comparing Choices",
+              "When you compare two runs, start with the first exchange where you answered differently."
+            ],
+            [
+              "Common Mistakes That Slow Down Itch.io Progress",
+              "Don't read a route overview as a choice-by-choice script."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "key-mechanics-and-numbers-confirmed-for-the-itch-io-version",
+        "heading": "Key Mechanics and Numbers Confirmed for the Itch.io Version",
+        "paragraphs": [
+          "The psychological evaluation appears at the end of a run. Read it alongside the ending rather than using it to decide whether you found a new one. For example, if two runs reach the same ending but the evaluations read differently, you have a difference worth noting, not an extra ending to count.",
+          "The game’s itch.io listing does not describe a separate itch stat, meter, numerical target, or reward. Treat the evaluation as feedback on the completed route, not as a score to maximize or a threshold you need to reach before an ending unlocks."
+        ],
+        "intro": "The creator lists five endings for I Can Smell You From Here. That number counts distinct outcomes, not the number of times you need to play: a replay that lands on an ending you’ve already seen doesn’t add to your tally. For details on individual outcomes, see the endings guide."
+      },
+      {
+        "id": "the-best-way-to-use-the-itch-io-listing-and-test-a-route",
+        "heading": "The Best Way to Use the Itch.io Listing and Test a Route",
+        "paragraphs": [
+          "Play your first run without the endings guide if you want the outcome to be a surprise. When a prompt makes you hesitate between two replies, note enough of its wording to recognize it later. Write down the answer you picked and the alternative you want to try. At the end, add the outcome to that note so you have a reference for your replay.",
+          "On your second run, repeat your earlier answers until you reach that prompt, then pick the alternative. Afterward, stick with your original replies wherever those options still appear. If the conversation takes a different turn and the old replies aren’t available, note where the two runs stopped matching instead of trying to force them back onto the same path.",
+          "Once you finish the replay, open the endings guide if you want to identify the outcome you reached or pick a different one to pursue. Save that lookup until after the run if you’d rather discover the result yourself."
+        ],
+        "intro": "Find I Can Smell You From Here on itch.io and check that the listing is under the developer’s account. Read the content warning before starting, then launch the browser version if you want to play without downloading a file. If you prefer a download, pick the file listed for Windows, Linux, or Android. The same page also carries the developer’s posts, so you don’t need to look for a separate listing."
+      },
+      {
+        "id": "tips-from-experienced-players-for-comparing-choices",
+        "heading": "Tips From Experienced Players for Comparing Choices",
+        "paragraphs": [
+          "Put the ending and the psychological evaluation next to your conversation notes. If a reply changes the immediate exchange but both runs reach the same ending, record the dialogue difference without calling it a new ending. If the endings differ and you changed several replies, leave open which choice mattered. A response that worked in one run is worth testing again, but that result alone does not make it the best answer in every conversation.",
+          "Use the endings guide when you need help identifying the outcome you reached or deciding which direction to explore next. It discusses individual outcomes without giving a choice-by-choice answer sequence. If you’d rather avoid spoilers, write down what happened in your own words before checking the guide. That gives you a record of what you actually saw, separate from what you learn about other routes."
+        ],
+        "intro": "When you compare two runs, start with the first exchange where you answered differently. Note what Idimya asked, which reply you selected, and how she responded. The exact wording is more useful than a label like “friendly” or “direct,” especially when two replies sound similar. On desktop, select your reply, check the wording, then hold to confirm it."
+      },
+      {
+        "id": "common-mistakes-that-slow-down-itch-io-progress",
+        "heading": "Common Mistakes That Slow Down Itch.io Progress",
+        "paragraphs": [
+          "Don't mistake an unconfirmed answer for a route problem. On desktop, Enter, Space, and the left mouse button can all advance regular dialogue, but choosing a reply is a separate action: select it, then hold to confirm. If you're still looking at the same choice, check whether you confirmed it before trying a different answer.",
+          "Keep launch problems separate from ending problems. If the game hasn't opened, the question is how to access it. If you've already reached an ending you didn't intend, returning to the itch.io listing won't tell you what to change in the conversation. Treat itch.io as the place you launch the game, not as a separate route to unlock."
+        ],
+        "intro": "Don't read a route overview as a choice-by-choice script. The endings guide explains the individual outcomes, but it doesn't tell you which answer to select at every prompt. If you picked the reply you intended at the end and still got an unexpected result, check where your earlier answers differed before assuming the final reply decided everything."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should players know about I Can Smell You From Here itch io?",
+        "answer": "The itch.io page is the developer’s own listing for the game. It brings together the description, content warning, browser version, downloadable files, and development posts. The game’s route progression comes from the conversation and its outcomes, while the listing itself is the access point."
+      },
+      {
+        "question": "How does itch work in I Can Smell You From Here?",
+        "answer": "Itch.io provides the place to play or download the game. Inside the game, progress is driven by dialogue and selected answers. The creator describes different outcomes from different choices, and the psychological evaluation shown at the end of a run helps you compare how routes develop."
+      },
+      {
+        "question": "Is itch worth it in I Can Smell You From Here?",
+        "answer": "The itch.io version is useful because it offers browser play as well as Windows, Linux, and Android downloads. Its value for replaying comes from the choice-driven structure and five listed endings. Players looking for exact ending routes should use the separate endings guide for detailed coverage."
+      },
+      {
+        "question": "What is the best itch strategy in I Can Smell You From Here?",
+        "answer": "Complete one conversation before trying to optimize it, then replay while changing a recognizable decision. Compare the dialogue, the resulting ending, and the final evaluation. The available guide material supports route testing, while a complete choice-by-choice answer sequence is not provided here."
+      },
+      {
+        "question": "Where can I find I Can Smell You From Here on itch.io?",
+        "answer": "Find it on the developer’s catproblem9735 itch.io game page. The listing contains the browser version and download options in one place. The separate Where to Play page covers the current platform choices and Steam availability, so use that page for the full access breakdown."
+      }
+    ],
+    "relatedSlugs": [
+      "where-to-play",
+      "controls",
+      "guide"
+    ],
+    "lastReviewed": "2026-11-29",
+    "keywords": [
+      "i can smell you from here itch"
+    ],
+    "primaryKeyword": "i can smell you from here itch",
+    "secondaryKeywords": [],
+    "searchIntent": "Itch matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
+    "priority": "P2",
+    "factsStatus": "verified"
+  },
+  {
+    "enabled": true,
+    "slug": "idimiya",
+    "pageType": "guide",
+    "navLabel": "Idimiya",
+    "title": "Idimiya I Can Smell You From Here (2026) – Tips & Strategy",
+    "description": "Get more out of idimiya in I Can Smell You From Here on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Read more.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Idimiya I Can Smell You From Here: Strategy, Key Mechanics & What to Avoid",
+      "lead": "If you came here looking for “Idimiya I Can Smell You From Here,” the character’s name is spelled Idimya, and you progress through her scene by choosing dialogue replies. A useful rule is to read each option in light of what you’ve already told her. If you’re replaying the date to see what a different reply changes, try changing one answer at a time. After the run, compare the ending and the psychological evaluation separately. The checklist below shows what to check before you confirm a reply and what to compare afterward.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "why-your-replies-matter-on-idimya-s-date",
+        "heading": "Why Your Replies Matter on Idimya’s Date",
+        "paragraphs": [
+          "You choose what the protagonist says as the conversation unfolds. When you weigh a reply, consider what it tells Idimya about the person sitting across from her, not just whether it sounds like something she’d want to hear. Making a good impression and getting through the date alive are two different goals."
+        ],
+        "intro": "In I Can Smell You From Here, Idimya is the protagonist’s first-ever dating-app match. She’s also a monster who hunts humans. That makes the first date a survival problem as much as a chance to make a good impression.",
+        "table": {
+          "caption": "Idimiya I Can Smell You From Here at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Why Your Replies Matter on Idimya’s Date",
+              "In I Can Smell You From Here, Idimya is the protagonist’s first-ever dating-app match."
+            ],
+            [
+              "Check a Reply Against What You Already Told Idimya",
+              "Before choosing a reply, work out what Idimya is asking you to explain."
+            ],
+            [
+              "Compare the Ending and Evaluation Separately",
+              "At the end of a run, record both the outcome shown and the psychological evaluation."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "check-a-reply-against-what-you-already-told-idimya",
+        "heading": "Check a Reply Against What You Already Told Idimya",
+        "paragraphs": [
+          "A reply that fits the conversation is not a guarantee of survival. Use this check to understand what you’re choosing, not to predict the ending. If you want to revisit the exchange and try another route, see the gameplay walkthrough for the full replay process."
+        ],
+        "intro": "Before choosing a reply, work out what Idimya is asking you to explain. If she follows up on something you just said, reread that exchange before judging the options by tone alone. A friendly answer can still dodge the question."
+      },
+      {
+        "id": "compare-the-ending-and-evaluation-separately",
+        "heading": "Compare the Ending and Evaluation Separately",
+        "paragraphs": [
+          "A changed assessment is worth keeping because it adds detail to your comparison even when the ending appears familiar. An evaluation difference alone does not establish a separate ending. For outcome-specific details, consult the endings guide at /endings/."
+        ],
+        "intro": "At the end of a run, record both the outcome shown and the psychological evaluation. Choices throughout the conversation influence the result, while the evaluation gives you another detail to compare across attempts. Keep the wording from each run so you can check differences without relying on memory."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is Idimiya a different character from Idimya?",
+        "answer": "The character guide uses Idimya for the protagonist’s dating-app match. If you see the extra “i” in a search result or in someone’s notes, look for Idimya when checking advice about the date. That is the name used in the character guide’s discussion of the encounter."
+      },
+      {
+        "question": "How many endings can the date lead to?",
+        "answer": "The creator lists five endings. If you’re keeping track across replays, use the ending as your count and keep your notes on the psychological evaluation alongside it. A different detail in the evaluation is useful for comparing runs, but it isn’t enough on its own to count another ending."
+      },
+      {
+        "question": "Does the endings guide tell me which reply to pick every time?",
+        "answer": "The endings guide discusses outcomes and directions such as Prey, being spared, attraction, and the hidden pacifist direction, but it doesn’t list every reply to choose. It’s better suited to looking up what happened after a run. If you want to keep the outcomes a surprise, finish your first run before opening it."
+      }
+    ],
+    "relatedSlugs": [
+      "idimya",
+      "controls",
+      "guide"
+    ],
+    "lastReviewed": "2026-11-29",
+    "keywords": [
+      "idimiya i can smell you from here"
+    ],
+    "primaryKeyword": "idimiya i can smell you from here",
+    "secondaryKeywords": [],
+    "searchIntent": "Idimiya matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
+    "priority": "P2",
+    "factsStatus": "verified"
+  },
+  {
+    "enabled": true,
+    "slug": "vegan",
+    "pageType": "guide",
+    "navLabel": "Vegan",
+    "title": "I Can Smell You From Here Vegan Guide (2026) – How It Works",
+    "description": "I Can Smell You From Here Vegan explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam.",
+    "navVisible": true,
+    "hero": {
+      "heading": "I Can Smell You From Here Vegan Guide: How It Works & Best Tips",
+      "lead": "Vegan is not documented as a mechanic, route, or ending in the available I Can Smell You From Here game information, so there is no verified vegan strategy or effect to report. The game’s documented outcomes are shaped by choices across the conversation, and an end-of-run psychological evaluation helps compare routes. To test a vegan-related interpretation, note the exact dialogue and choices in a run, then compare the ending and evaluation with a replay that changes one answer. The sections below separate confirmed route mechanics from practical comparison steps and explain where to find ending details.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-is-confirmed-about-vegan-and-the-game-s-routes",
+        "heading": "What Is Confirmed About Vegan and the Game’s Routes",
+        "paragraphs": [
+          "Conversation choices influence the outcome, and the psychological evaluation at the end provides a way to compare completed runs. Neither detail establishes which answers would qualify a route as vegan or whether that description corresponds to a particular ending.",
+          "The existing ending coverage discusses Prey, being spared, attraction, and a hidden pacifist direction. Treat vegan and pacifist as separate terms when reading about these possibilities. A pacifist description alone does not establish a dietary requirement or identify a vegan ending."
+        ],
+        "intro": "I Can Smell You From Here has five endings listed by its creator. That gives players a confirmed ending count, but the available ending information leaves vegan-specific dialogue effects, route requirements, and unlock conditions unknown.",
+        "table": {
+          "caption": "I Can Smell You From Here Vegan at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What Is Confirmed About Vegan and the Game’s Routes",
+              "I Can Smell You From Here has five endings listed by its creator."
+            ],
+            [
+              "How Conversation Choices Shape the Run",
+              "In I Can Smell You From Here, your responses steer the conversation, and choosing a different answer can change how the run ends."
+            ],
+            [
+              "A Careful Method for Testing a Vegan-Related Route",
+              "If you associate a particular answer with being vegan, use that answer as the starting point for a comparison."
+            ],
+            [
+              "Where to Find Ending Details and Play the Game",
+              "Read the I Can Smell You From Here endings guide if you want to identify the outcome you reached or see which other endings to look for."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "how-conversation-choices-shape-the-run",
+        "heading": "How Conversation Choices Shape the Run",
+        "paragraphs": [
+          "At the end of the run, read the psychological evaluation alongside the ending. The ending tells you what happened; the evaluation gives you another point of comparison when you revisit the conversation. If two runs end the same way, you can still check whether the evaluations differ. If the ending or evaluation changes after you picked several different answers, the result shows that the runs differed, but it does not tell you which reply made the difference."
+        ],
+        "intro": "In I Can Smell You From Here, your responses steer the conversation, and choosing a different answer can change how the run ends. Pay attention to choices throughout the exchange rather than assuming the final reply decides everything. A topic coming up in dialogue is not the same as an answer on that topic changing the outcome."
+      },
+      {
+        "id": "a-careful-method-for-testing-a-vegan-related-route",
+        "heading": "A Careful Method for Testing a Vegan-Related Route",
+        "paragraphs": [
+          "Keep a record of the complete run before changing anything. A short choice log lets you retrace earlier answers and identify where two attempts diverge. Include later decisions too, since changing those alongside your target answer makes the comparison harder to interpret."
+        ],
+        "intro": "If you associate a particular answer with being vegan, use that answer as the starting point for a comparison. Write down the wording that prompted your interpretation and the surrounding exchange. This gives you a specific choice to revisit when testing another route."
+      },
+      {
+        "id": "where-to-find-ending-details-and-play-the-game",
+        "heading": "Where to Find Ending Details and Play the Game",
+        "paragraphs": [
+          "To play or replay I Can Smell You From Here, look up the full title on itch.io and open the listing by catproblem9735. You can start in your browser without downloading a copy, or choose the download for Windows, Linux, or Android. If you’re deciding whether to play for the first time, read the content warning on the developer’s listing before you start."
+        ],
+        "intro": "Read the I Can Smell You From Here endings guide if you want to identify the outcome you reached or see which other endings to look for. The guide discusses specific outcomes, so finish your first run before opening it if you want to avoid spoilers."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does I Can Smell You From Here have a vegan route?",
+        "answer": "The available game information does not identify a vegan route, vegan choice, or vegan ending. It confirms that dialogue choices affect outcomes and that the game provides an end-of-run psychological evaluation, so a vegan interpretation should be treated as something to test against the displayed results."
+      },
+      {
+        "question": "Can a vegan choice change an ending?",
+        "answer": "No vegan-specific choice or effect is established in the available facts. The confirmed guidance is that choices across the conversation influence the outcome. To check a particular reply, record it and compare a replay that changes that answer, then consult the endings guide for ending-specific information."
+      },
+      {
+        "question": "How can I compare two possible routes?",
+        "answer": "Keep a note of the reply you changed and the context around it, then compare the outcome and psychological evaluation at the end of each run. The game’s guide covers testing another route, while the endings guide is the place for details about the distinct outcomes."
+      }
+    ],
+    "relatedSlugs": [
+      "endings",
+      "controls",
+      "guide"
+    ],
+    "lastReviewed": "2026-11-29",
+    "keywords": [
+      "i can smell you from here vegan"
+    ],
+    "primaryKeyword": "i can smell you from here vegan",
+    "secondaryKeywords": [],
+    "searchIntent": "Vegan matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
+    "priority": "P2",
+    "factsStatus": "verified"
   }
 ]
