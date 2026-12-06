@@ -24,7 +24,8 @@
       "controls",
       "where-to-play",
       "walkthrough",
-      "vegan"
+      "vegan",
+      "characters"
     ],
     "sections": [
       {
@@ -239,7 +240,8 @@
     "relatedSlugs": [
       "controls",
       "endings",
-      "itch"
+      "itch",
+      "characters"
     ],
     "sections": [
       {
@@ -429,7 +431,10 @@
       "endings",
       "where-to-play",
       "controls",
-      "idimiya"
+      "idimiya",
+      "characters",
+      "girl-name",
+      "idemia"
     ],
     "sections": [
       {
@@ -580,7 +585,11 @@
       "walkthrough",
       "itch",
       "idimiya",
-      "vegan"
+      "vegan",
+      "route",
+      "girl-name",
+      "tv-trope",
+      "idemia"
     ],
     "sections": [
       {
@@ -767,7 +776,11 @@
       "walkthrough",
       "itch",
       "idimiya",
-      "vegan"
+      "vegan",
+      "route",
+      "girl-name",
+      "tv-trope",
+      "idemia"
     ],
     "sections": [
       {
@@ -1069,7 +1082,9 @@
     "relatedSlugs": [
       "guide",
       "controls",
-      "endings"
+      "endings",
+      "route",
+      "tv-trope"
     ],
     "lastReviewed": "2026-11-29",
     "keywords": [
@@ -1396,6 +1411,554 @@
     "primaryKeyword": "i can smell you from here vegan",
     "secondaryKeywords": [],
     "searchIntent": "Vegan matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
+    "priority": "P2",
+    "factsStatus": "verified"
+  },
+  {
+    "enabled": true,
+    "slug": "characters",
+    "pageType": "database",
+    "navLabel": "Characters",
+    "title": "I Can Smell You From Here Characters List (2026) – Stats",
+    "description": "All I Can Smell You From Here characters on PC and Steam in one table: what each one does, how to get it, and which to prioritise first. Updated for Steam.",
+    "navVisible": true,
+    "hero": {
+      "heading": "I Can Smell You From Here Characters: Full List, Stats & How to Get Them",
+      "lead": "If you’re looking up I Can Smell You From Here characters, the key name is Idimya, the protagonist’s dating-app match. The comparison below identifies her and the player character by their roles in the date rather than ranking them by stats. You meet Idimya in the story, then choose how the protagonist replies to her. Those replies can change how the date ends. Start with the role table, then check how to get to the conversation and where to look if you want to explore a different outcome.",
+      "eyebrow": "Database"
+    },
+    "sections": [
+      {
+        "id": "how-you-meet-idimya-on-the-first-date",
+        "heading": "How You Meet Idimya on the First Date",
+        "paragraphs": [
+          "To continue the scene, press to advance the dialogue. When a reply appears, select the answer you want and hold to confirm it. Read the options before confirming; the conversation is driven by your replies, and the choices can affect the outcome.",
+          "For the full desktop input list, including controls beyond advancing dialogue and confirming a reply, see the controls guide. The encounter does not require a separate character unlock sequence: it starts with that first match."
+        ],
+        "intro": "Idimya’s scene begins when she becomes the protagonist’s first dating-app match. The match leads into a conversation where the protagonist must consider more than whether Idimya is pleased: she is a monster who preys on humans, so the date also carries a survival risk.",
+        "table": {
+          "caption": "I Can Smell You From Here Characters at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How You Meet Idimya on the First Date",
+              "Idimya’s scene begins when she becomes the protagonist’s first dating-app match."
+            ],
+            [
+              "What Your Replies Change in the Date",
+              "Your replies can change how the date ends."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "what-your-replies-change-in-the-date",
+        "heading": "What Your Replies Change in the Date",
+        "paragraphs": [
+          "If you want to compare outcomes, pay attention to the reply you select and how the date concludes. On a replay, changing one answer while keeping earlier choices consistent can make it easier to see what that response changed. The game’s full ending details are covered in the I Can Smell You From Here endings guide, which is the place to check for outcome-specific information.",
+          "This character list focuses on who appears in the date and what their roles are. It does not rank characters by stats or assign a value to individual replies. Treat the choices as decisions that can shape the date’s outcome, then use the endings guide when you want to explore the possible conclusions."
+        ],
+        "intro": "Your replies can change how the date ends. The conversation is choice-driven, so the outcome depends on choices you make as you talk with Idimya. This makes each response part of the route you are shaping, rather than a character stat or a priority pick. There is no single reply recommendation in this section because the useful choice depends on which outcome you want to explore."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is Idimiya the same character as Idimya?",
+        "answer": "The date’s name is spelled Idimya, without the extra “i” in “Idimiya.” If you’re searching for the girl from the dating-app scene, use Idimya to find the character guide. If you’re looking for help with a particular result from her scene, look in the endings guide instead."
+      },
+      {
+        "question": "Does the five-ending count tell you how many characters there are?",
+        "answer": "Five is the number of endings the creator lists, not a cast count. The psychological evaluation shown after a run is another thing to keep separate: it gives you a way to compare runs alongside the ending you reached. Neither number nor evaluation serves as a character list."
+      },
+      {
+        "question": "Where can I play Idimya’s scene on PC?",
+        "answer": "The developer’s itch.io listing lets you play in a browser or download the Windows or Linux version. If you were looking for a Steam copy, check the site’s Where to Play guide for platform availability before looking for a separate download."
+      }
+    ],
+    "relatedSlugs": [
+      "idimya",
+      "endings",
+      "where-to-play"
+    ],
+    "lastReviewed": "2026-12-06",
+    "keywords": [
+      "i can smell you from here characters"
+    ],
+    "primaryKeyword": "i can smell you from here characters",
+    "secondaryKeywords": [],
+    "searchIntent": "Every characters in I Can Smell You From Here is listed below with what it does and how to get it. Start with the comparison table, then check the unlock steps and our priority picks.",
+    "priority": "P2",
+    "factsStatus": "verified"
+  },
+  {
+    "enabled": true,
+    "slug": "route",
+    "pageType": "guide",
+    "navLabel": "Route",
+    "title": "I Can Smell You From Here Routes Guide (2026) – How It Works",
+    "description": "I Can Smell You From Here Routes explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam.",
+    "navVisible": true,
+    "hero": {
+      "heading": "I Can Smell You From Here Routes Guide: How It Works & Best Tips",
+      "lead": "I Can Smell You From Here routes are shaped by your dialogue choices across the conversation; the game does not document a separate route-stat system. The creator lists five endings, and the psychological evaluation shown after a run gives you another way to compare outcomes. To test a route, finish one playthrough, note a choice you want to revisit, then change that answer on a replay while keeping earlier replies the same where possible. Compare the ending and evaluation separately rather than assuming one detail explains the whole result. The sections below outline the confirmed mechanics, a practical comparison method, and common tracking mistakes; for full ending details, see the endings guide.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "how-dialogue-choices-shape-a-route",
+        "heading": "How Dialogue Choices Shape a Route",
+        "paragraphs": [
+          "There is also no separately documented stat or progression system that you need to raise, balance, or unlock. Treat the route as a conversation-based result rather than a visible meter. If you are testing a theory, record the exact reply you selected and the surrounding choices instead of guessing that an unseen score changed. This keeps your comparison tied to decisions you can actually reproduce.",
+          "The psychological evaluation shown at the end of a run is useful for comparing routes, but it should not be treated as a route stat or a direct explanation of every outcome. Finish a playthrough, note both the ending and the evaluation, then replay with a changed conversation choice when you want to test the difference. The game’s five-ending framework gives you a reason to compare complete runs, while the evaluation adds context after the conversation is over."
+        ],
+        "intro": "Choices matter across the conversation in I Can Smell You From Here. A reply is not presented as an isolated route button; it becomes part of the conversation you are building. That means the practical way to understand a choice is to read it alongside what you have already told Idimya, then consider how the new answer changes the direction of the date. Different choices can lead to different outcomes, but the available game information does not provide a guaranteed answer sequence for reaching each one.",
+        "table": {
+          "caption": "I Can Smell You From Here Routes at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How Dialogue Choices Shape a Route",
+              "Choices matter across the conversation in I Can Smell You From Here."
+            ],
+            [
+              "A Controlled Method for Testing a Different Route",
+              "Finish a first run and use it as your baseline."
+            ],
+            [
+              "Compare the Ending and Evaluation Separately",
+              "After each run, record the ending you reached and the psychological evaluation as two separate observations."
+            ],
+            [
+              "Read Each Reply in Context Before Confirming It",
+              "Read Idimya’s latest line before deciding which reply fits."
+            ],
+            [
+              "Route-Tracking Mistakes That Make Comparisons Unclear",
+              "Route comparisons become difficult to interpret when a replay changes several dialogue answers together."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "a-controlled-method-for-testing-a-different-route",
+        "heading": "A Controlled Method for Testing a Different Route",
+        "paragraphs": [
+          "On the replay, follow your first run up to that decision. If you realize you picked a different reply earlier, restart if you want a clean comparison. If you’d rather keep going, mark that earlier reply as the first difference; the run is still useful for exploring, but it no longer tests just the answer you meant to change."
+        ],
+        "intro": "Finish a first run and use it as your baseline. When you reach a decision you’d like to revisit, jot down the line that prompted it, the reply you picked, and the alternative you want to try. The prompt makes a better landmark than a note like “the third choice,” especially if the replay takes you through a different exchange."
+      },
+      {
+        "id": "compare-the-ending-and-evaluation-separately",
+        "heading": "Compare the Ending and Evaluation Separately",
+        "paragraphs": [
+          "Use two separate notes for each run: one for the ending and one for the evaluation. When you compare runs, check both entries rather than treating the evaluation as the ending or assuming it explains exactly why an ending occurred. The available information does not establish a fixed relationship between a particular evaluation and a particular ending.",
+          "For descriptions of the five endings, see the endings guide. Keep your route notes focused on the outcome and evaluation you actually saw; this gives you a clear comparison without relying on an unsupported answer sequence."
+        ],
+        "intro": "After each run, record the ending you reached and the psychological evaluation as two separate observations. The game’s creator lists five endings, while the evaluation appears after a run and can help you compare routes. Keeping the results distinct makes it easier to see what changed when you replay a conversation with a different reply."
+      },
+      {
+        "id": "read-each-reply-in-context-before-confirming-it",
+        "heading": "Read Each Reply in Context Before Confirming It",
+        "paragraphs": [
+          "Selecting a reply and confirming it are separate actions: choose the reply, then hold to confirm. Use that pause to reread the whole option, not just its opening words. Two replies can sound equally friendly while saying different things: one might answer the question directly, while the other shifts the conversation away from it. If that distinction is the reason you prefer one, check that you’ve selected the right line before you hold."
+        ],
+        "intro": "Read Idimya’s latest line before deciding which reply fits. Is she asking a new question, or following up on something you already told her? If it’s a follow-up, recall the specific detail she’s responding to. A reply can sound reasonable on its own but read differently next to your earlier answer. If you’ve already taken a position on the topic, check whether the new reply sticks with it, qualifies it, or reverses it."
+      },
+      {
+        "id": "route-tracking-mistakes-that-make-comparisons-unclear",
+        "heading": "Route-Tracking Mistakes That Make Comparisons Unclear",
+        "paragraphs": [
+          "The available route overview does not provide a choice-by-choice answer sequence. Use it to understand the broader ending structure, then make your own notes during each conversation. Record the reply you selected, where it appeared in the dialogue, and the ending shown after the run. This gives you a personal comparison record without treating a summary as a guaranteed script.",
+          "Read each option in the context of what you have already told Idimya before confirming it. A reply can change the direction you are testing, so writing down the surrounding exchange helps you remember what happened when you replay the scene. Afterward, compare the ending and psychological evaluation as separate results. This keeps one visible outcome from being treated as proof that every earlier choice had the same effect."
+        ],
+        "intro": "Route comparisons become difficult to interpret when a replay changes several dialogue answers together. If the ending changes afterward, you cannot tell which reply influenced the result. Keep earlier choices consistent where possible, then revisit one answer so the two runs have a clear point of difference."
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does a route work in I Can Smell You From Here?",
+        "answer": "The game is choice-driven: replies across the conversation influence the outcome. The creator lists five endings, and an end-of-run psychological evaluation helps you compare routes. No separate stat or progression system is documented, so track the choices you make rather than looking for a confirmed route meter."
+      },
+      {
+        "question": "Is route testing worth doing?",
+        "answer": "It is useful if you want to see how a different reply changes your run. Finish one playthrough, choose a decision to revisit, and change that answer on a replay while keeping earlier replies the same where possible. This makes the comparison easier to interpret, though it does not guarantee a particular ending."
+      },
+      {
+        "question": "What is a practical route strategy?",
+        "answer": "Read each option in light of what you have already told Idimya. For a comparison run, write down the decision you want to test and change one answer at a time. Afterward, record the ending and the psychological evaluation as separate observations."
+      },
+      {
+        "question": "Where can I find the full ending details?",
+        "answer": "Use the I Can Smell You From Here endings guide for ending-specific information. It discusses the listed outcomes but does not provide a choice-by-choice answer sequence, so use it to identify or compare endings rather than as a guaranteed route script."
+      }
+    ],
+    "relatedSlugs": [
+      "guide",
+      "controls",
+      "walkthrough"
+    ],
+    "lastReviewed": "2026-12-06",
+    "keywords": [
+      "i can smell you from here routes"
+    ],
+    "primaryKeyword": "i can smell you from here routes",
+    "secondaryKeywords": [],
+    "searchIntent": "Route matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
+    "priority": "P2",
+    "factsStatus": "verified"
+  },
+  {
+    "enabled": true,
+    "slug": "girl-name",
+    "pageType": "guide",
+    "navLabel": "Girl Name",
+    "title": "I Can Smell You From Here Girl Name Explained (2026)",
+    "description": "Girl name in I Can Smell You From Here on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Updated for Steam players.",
+    "navVisible": true,
+    "hero": {
+      "heading": "I Can Smell You From Here Girl Name Explained: Mechanics, Tips & Mistakes",
+      "lead": "“I Can Smell You From Here girl name” most likely refers to Idimya, the character at the center of the game’s date; her name is spelled Idimya. The available game information describes dialogue choices that shape the conversation and its outcome, but it does not establish a separate “Girl Name” stat or mechanic. Read each reply in the context of what you have already said, then compare the result with a replay that changes one answer. The sections below explain the name, what is known about the choices, and a practical way to test a different reply. The FAQ clarifies what the game information does and does not confirm.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "the-name-points-to-idimya-the-character-at-the-center-of-the-date",
+        "heading": "The Name Points to Idimya, the Character at the Center of the Date",
+        "paragraphs": [
+          "Idimya is the central character in the date scene. If you searched for “girl name,” this spelling is the direct answer; the game information does not describe “Girl Name” as a separate character, stat, or unlock. Her scene progresses through dialogue replies, so use Idimya when looking for information about the character or her conversation."
+        ],
+        "intro": "The name you are looking for is Idimya, spelled I-d-i-m-y-a. “Idimiya” is a common-looking alternative, but the character’s name is written without the second “i.”",
+        "table": {
+          "caption": "I Can Smell You From Here Girl Name at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "The Name Points to Idimya, the Character at the Center of the Date",
+              "The name you are looking for is Idimya, spelled I-d-i-m-y-a."
+            ],
+            [
+              "What the Game Confirms About Dialogue Choices",
+              "The important mechanic is the conversation itself: your selected replies influence the outcome of the run."
+            ],
+            [
+              "Test a Different Reply One Choice at a Time",
+              "Finish a first run and use it as your baseline."
+            ],
+            [
+              "Read Each Reply in the Context of Earlier Dialogue",
+              "A reply is easier to judge when you connect it to what you have already told Idimya."
+            ],
+            [
+              "Keep the Ending and Evaluation as Separate Results",
+              "When comparing playthroughs, record two results for each run: the ending you reached and the psychological evaluation shown afterward."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "what-the-game-confirms-about-dialogue-choices",
+        "heading": "What the Game Confirms About Dialogue Choices",
+        "paragraphs": [
+          "The game is described as having five endings, but the available information does not provide a complete answer-by-answer route list. It also does not establish a separate “girl name” stat, score, or unlock tied to Idimya’s name. In practical terms, entering or knowing the character’s name is not the same as managing a documented progression meter; the evidence points to dialogue decisions as the part that changes the outcome.",
+          "After a run, the psychological evaluation gives you another result to compare alongside the ending. Treat these as separate observations: one run may show a different conclusion, while the evaluation helps you understand how that route was assessed. For a cleaner comparison, write down the replies you selected and change only one answer on the next attempt. That approach shows which decision changed the result without assuming a reward or effect that the game information does not document."
+        ],
+        "intro": "The important mechanic is the conversation itself: your selected replies influence the outcome of the run. That makes each answer part of route testing rather than a simple name-entry step. Read an option before confirming it, consider how it fits the exchange so far, and record the choice if you plan to compare results later."
+      },
+      {
+        "id": "test-a-different-reply-one-choice-at-a-time",
+        "heading": "Test a Different Reply One Choice at a Time",
+        "paragraphs": [
+          "On replay, use your notes to match your earlier replies, then pick the alternative at the choice you marked. After that, stick with your original answers wherever they are still available. If the dialogue takes a different turn and you have to make a new choice, note where you could no longer follow your first run. You can still compare the two runs, but you won’t be able to pin every later difference on the reply you swapped.",
+          "If both runs end the same way, treat that as a result for this particular sequence of replies, not proof that the answer never matters. To test another choice, go back to your original notes so you don’t carry the first change into the next replay."
+        ],
+        "intro": "Finish a first run and use it as your baseline. As you play, jot down the replies you pick in order. When you reach a choice you want to revisit, note the line that prompted it, the answer you picked, and the alternative you want to try. That gives you a way to recognize the same moment on replay without relying on where the option appeared on screen."
+      },
+      {
+        "id": "read-each-reply-in-the-context-of-earlier-dialogue",
+        "heading": "Read Each Reply in the Context of Earlier Dialogue",
+        "paragraphs": [
+          "Use the dialogue history when you need to check the exact wording. Read the option fully before confirming it, then hold the confirmation input rather than selecting it accidentally. On desktop, dialogue can be advanced with Enter, Space, or the left mouse button; the important part here is taking time to review the conversation before committing to the next reply.",
+          "If you are testing how context affects a result, keep the earlier answers unchanged and focus on the response you want to examine. Record what you said immediately before it, what you selected, and how the run ended. This makes the comparison more useful than changing several replies at once, because you can identify which decision was different without treating the girl’s name as a separate stat or mechanic."
+        ],
+        "intro": "A reply is easier to judge when you connect it to what you have already told Idimya. Before choosing, look back at the recent exchange and ask whether the new answer continues your earlier position, changes it, or introduces a response that may sound inconsistent. This does not reveal a guaranteed route by itself, but it gives you a clearer way to compare decisions across runs."
+      },
+      {
+        "id": "keep-the-ending-and-evaluation-as-separate-results",
+        "heading": "Keep the Ending and Evaluation as Separate Results",
+        "paragraphs": [
+          "For a useful comparison, note the reply you changed and keep earlier answers the same where possible. Then write down the ending and evaluation from each run. This gives you a simple record of what happened without assuming that one result explains the other or that a particular answer guarantees a specific outcome.",
+          "The creator lists five endings for I Can Smell You From Here. For details about the endings themselves, see the endings guide; this section focuses on recording and comparing your results."
+        ],
+        "intro": "When comparing playthroughs, record two results for each run: the ending you reached and the psychological evaluation shown afterward. Your choices can influence the outcome, and the evaluation provides a separate way to compare routes. Keeping these observations apart makes it easier to see whether a changed reply coincided with a different ending, a different evaluation, or both."
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does girl name work in I Can Smell You From Here?",
+        "answer": "The name appears to refer to Idimya, whose dialogue scene progresses through player-selected replies. The available information describes choices shaping outcomes and an evaluation after a run; it does not describe “Girl Name” as a separate stat or progression system."
+      },
+      {
+        "question": "Is girl name worth it in I Can Smell You From Here?",
+        "answer": "There is no documented mechanic called “Girl Name” to rate as worthwhile. If you mean Idimya’s scene, the useful approach is to read each reply in context and use a replay to compare one changed answer with your earlier run."
+      },
+      {
+        "question": "What is the best girl name strategy in I Can Smell You From Here?",
+        "answer": "Treat the search phrase as a reference to Idimya, then track the conversation rather than looking for an undocumented name-based strategy. Note a reply you want to test, change that answer on replay, and compare the ending and evaluation separately."
+      }
+    ],
+    "relatedSlugs": [
+      "idimya",
+      "controls",
+      "guide"
+    ],
+    "lastReviewed": "2026-12-06",
+    "keywords": [
+      "i can smell you from here girl name"
+    ],
+    "primaryKeyword": "i can smell you from here girl name",
+    "secondaryKeywords": [],
+    "searchIntent": "Girl Name matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
+    "priority": "P2",
+    "factsStatus": "verified"
+  },
+  {
+    "enabled": true,
+    "slug": "tv-trope",
+    "pageType": "guide",
+    "navLabel": "Tv Trope",
+    "title": "I Can Smell You From Here Tv Tropes (2026) – Tips & Strategy",
+    "description": "Get more out of tv trope in I Can Smell You From Here on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Read more.",
+    "navVisible": true,
+    "hero": {
+      "heading": "I Can Smell You From Here Tv Tropes: Strategy, Key Mechanics & What to Avoid",
+      "lead": "I Can Smell You From Here TV Tropes does not appear as a separately documented game mechanic, stat, or progression system. The confirmed route mechanic is that dialogue choices across the conversation influence the outcome, with a psychological evaluation shown after a run. Read each reply in the context of what you have already said, then compare the result with a replay that changes one answer. The sections below separate confirmed mechanics from a practical testing method and explain how to avoid confusing route comparisons. For ending-specific details, see the endings guide.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "how-dialogue-choices-shape-a-run",
+        "heading": "How Dialogue Choices Shape a Run",
+        "paragraphs": [
+          "A TV trope describes a familiar storytelling pattern. You can use one to describe what happens on the date, but it is not a documented stat to raise or a separate route to unlock. If you see a trope label in a discussion of the game, treat it as a description of the scene, not an instruction to pick a particular reply.",
+          "The psychological evaluation appears after the run. Think of it as feedback on the playthrough you just finished, not a score you need to raise during the date. It gives you another way to look at the result, but it is not a choice-by-choice explanation of why you reached that ending."
+        ],
+        "intro": "The first date with Idimya progresses through the replies you choose. When the conversation offers a decision, you pick what to say, and different replies over the course of the date can lead to different endings. That does not mean every choice changes the ending or that the last answer decides the run on its own.",
+        "table": {
+          "caption": "I Can Smell You From Here Tv Tropes at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How Dialogue Choices Shape a Run",
+              "The first date with Idimya progresses through the replies you choose."
+            ],
+            [
+              "Read Each Reply Against the Conversation So Far",
+              "Before confirming a reply, identify what Idimya is responding to."
+            ],
+            [
+              "Test a Different Outcome by Changing One Answer",
+              "Use your first completed run as a baseline for comparison."
+            ],
+            [
+              "Record the Ending and Evaluation Separately",
+              "When a run finishes, write down the ending you reached and the psychological evaluation in separate entries."
+            ],
+            [
+              "Avoid Changing Several Replies in One Replay",
+              "A replay is easiest to interpret when only one answer changes."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "read-each-reply-against-the-conversation-so-far",
+        "heading": "Read Each Reply Against the Conversation So Far",
+        "paragraphs": [
+          "If two options seem similar, put each one in your own words. Look for a difference in what you're saying, not just how you're saying it. For example, if one reply addresses a question directly and another shifts the subject, decide whether you want to answer or deflect rather than picking whichever line sounds friendlier.",
+          "If you're unsure how to read a line, separate the words on screen from the motive you're attributing to Idimya. You can choose a reply without deciding what she secretly means. Base your choice on what she actually said and what you want your answer to communicate."
+        ],
+        "intro": "Before confirming a reply, identify what Idimya is responding to. Is she asking for a new detail, or following up on something you already told her? For a follow-up, recall your earlier answer before weighing the new options. A reply that sounds natural on its own might change what you previously told her."
+      },
+      {
+        "id": "test-a-different-outcome-by-changing-one-answer",
+        "heading": "Test a Different Outcome by Changing One Answer",
+        "paragraphs": [
+          "On the replay, keep your earlier replies the same where possible. When the conversation reaches the selected decision, choose the alternative reply and continue through the rest of the scene. This gives you a clearer comparison because the changed answer is easier to identify as the reason for any difference between the two runs.",
+          "After finishing, compare the new result with your baseline. Check what changed in the outcome and keep a short record of the answer you selected. The game does not provide a choice-by-choice answer sequence, so this replay method lets you explore different outcomes while preserving your own decision history and avoiding a spoiler-heavy list of replies.",
+          "A simple comparison record can include the following details."
+        ],
+        "intro": "Use your first completed run as a baseline for comparison. Before starting again, note the reply you want to revisit and record the outcome you reached. Reading the dialogue before confirming the choice helps you identify the decision you are testing instead of changing an answer without knowing what it may affect."
+      },
+      {
+        "id": "record-the-ending-and-evaluation-separately",
+        "heading": "Record the Ending and Evaluation Separately",
+        "paragraphs": [
+          "After a replay, compare each entry with its counterpart from the previous run. First check the ending, then read the evaluation alongside your earlier record. Record any observed difference under the relevant entry. If the wording matches, keep that observation too. This gives you a clearer account of what appeared at the end of each attempt.",
+          "The creator lists five endings in I Can Smell You From Here. Use the endings guide for ending-specific details when you want to identify or explore an outcome. Keep your evaluation notes alongside that ending record for future comparisons."
+        ],
+        "intro": "When a run finishes, write down the ending you reached and the psychological evaluation in separate entries. Preserve the wording shown on screen so you can compare it with a later result without relying on memory. A note such as “different result” leaves out which part actually changed."
+      },
+      {
+        "id": "avoid-changing-several-replies-in-one-replay",
+        "heading": "Avoid Changing Several Replies in One Replay",
+        "paragraphs": [
+          "Changing several replies at once creates multiple possible reasons for a different outcome. If the ending changes, you cannot easily tell which answer mattered. The same problem applies to the psychological evaluation, since it may also differ between runs. Record the ending and evaluation as separate observations instead of treating one as a complete explanation of the other.",
+          "Use the comparison as a focused route test. Keep one run as your reference, change one decision, and write down what appears after the conversation finishes. For broader route tracking and ending-specific details, continue with the routes guide."
+        ],
+        "intro": "A replay is easiest to interpret when only one answer changes. Note the exact dialogue around each decision, along with the reply you selected. On the next run, keep the earlier conversation choices consistent where possible, then change the single answer you want to test. This gives you a clearer basis for judging whether that decision altered the result."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is TV Trope a documented mechanic in the game?",
+        "answer": "The available game information does not describe a separate TV Trope mechanic, stat, or progression system. What it does describe is a choice-driven conversation: replies influence the outcome, and a psychological evaluation appears after the run."
+      },
+      {
+        "question": "How can I compare the effect of a different reply?",
+        "answer": "Use a completed run as your baseline. On a replay, change the answer you want to test while keeping earlier replies the same where possible. Then compare the ending and the psychological evaluation separately."
+      },
+      {
+        "question": "Where can I find details about the game's endings?",
+        "answer": "The creator lists five endings, and the dedicated endings guide covers ending-specific details. Use that guide to identify outcomes while keeping your own notes on which dialogue decision you changed between runs."
+      }
+    ],
+    "relatedSlugs": [
+      "controls",
+      "guide",
+      "walkthrough"
+    ],
+    "lastReviewed": "2026-12-06",
+    "keywords": [
+      "i can smell you from here tv tropes"
+    ],
+    "primaryKeyword": "i can smell you from here tv tropes",
+    "secondaryKeywords": [],
+    "searchIntent": "Tv Trope matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
+    "priority": "P2",
+    "factsStatus": "verified"
+  },
+  {
+    "enabled": true,
+    "slug": "idemia",
+    "pageType": "guide",
+    "navLabel": "Idemia",
+    "title": "Idemia I Can Smell You From Here Guide (2026) – How It Works",
+    "description": "Idemia I Can Smell You From Here explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Idemia I Can Smell You From Here Guide: How It Works & Best Tips",
+      "lead": "The phrase “idemia I Can Smell You From Here” appears to refer to Idimya, the character at the center of the game’s first-date conversation. Your replies shape the outcome, and the psychological evaluation shown after a run helps compare routes. Read each answer in the context of what you have already told her, then change one reply at a time when testing a different result. The sections below cover the confirmed choice mechanics, a practical replay method, and common tracking mistakes; for character background or specific endings, see the Idimya and endings guides.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "how-dialogue-choices-shape-idimya-s-date",
+        "heading": "How Dialogue Choices Shape Idimya’s Date",
+        "paragraphs": [
+          "When weighing your options, ask what each reply would tell Idimya. A line that sounds reassuring on its own might contradict something you said earlier. If you want to give a consistent account, choose the reply that fits what you've already told her rather than defaulting to whichever option sounds friendliest. The outcome can reflect choices from across the conversation, so don't assume the last reply decides the date on its own.",
+          "At the end of a run, the ending tells you what happened on the date; the psychological evaluation gives you another way to compare how you played it. Read them separately. If two runs reach the same ending, for example, you can still check whether the evaluations differ. A matching ending by itself doesn't tell you whether both evaluations read the same way."
+        ],
+        "intro": "In I Can Smell You From Here, you steer the date with Idimya by choosing what to say. Advancing dialogue and submitting an answer are separate actions: press to move through the conversation, then select a reply and hold to confirm it. That distinction matters at a choice prompt, where selecting a line isn't the same as committing to it.",
+        "table": {
+          "caption": "Idemia I Can Smell You From Here at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How Dialogue Choices Shape Idimya’s Date",
+              "In I Can Smell You From Here, you steer the date with Idimya by choosing what to say."
+            ],
+            [
+              "Use a One-Change Replay to Test a Different Result",
+              "Finish your first run with Idimya and use it as your baseline, even if it ends differently than you hoped."
+            ],
+            [
+              "Track the Five-Endings Framework Without Guessing at Answers",
+              "The creator lists five endings for I Can Smell You From Here."
+            ],
+            [
+              "Avoid Replay Habits That Make Results Hard to Compare",
+              "If you changed several replies and got a different result, don’t credit the last reply just because it’s the easiest one to remember."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "use-a-one-change-replay-to-test-a-different-result",
+        "heading": "Use a One-Change Replay to Test a Different Result",
+        "paragraphs": [
+          "On the next run, match your earlier replies where possible, then pick the alternative you noted. After that point, keep matching your original replies whenever the same options appear. If the conversation takes you to a different choice, note where it diverged and finish the run. That gives you a record of what followed your test reply without assuming it was the only choice that shaped the final result.",
+          "Compare the ending and the psychological evaluation separately. If the ending matches but the evaluation reads differently, note exactly what changed in the evaluation rather than counting it as a new ending. If both match, record that this particular swap left both results unchanged along the route you played. For your next test, return to the original set of replies and pick a different moment to revisit, so you’re comparing each experiment against the same first run."
+        ],
+        "intro": "Finish your first run with Idimya and use it as your baseline, even if it ends differently than you hoped. When you reach a choice you’re curious about, jot down the line that introduced it, the exact reply you picked, and the alternative you want to try. The line gives you a way to recognize the same moment on replay without relying on where it appeared in the conversation."
+      },
+      {
+        "id": "track-the-five-endings-framework-without-guessing-at-answers",
+        "heading": "Track the Five-Endings Framework Without Guessing at Answers",
+        "paragraphs": [
+          "Keep a separate note for each completed run. Record the replies you chose and the ending you reached, then compare the notes when a later run produces a different result. This makes it easier to spot which choices changed without assuming that one answer guarantees a particular ending.",
+          "For spoiler details about individual endings, use the dedicated endings guide. Here, the five-ending count is simply a tracking framework. It can help you distinguish completed outcomes from runs you still want to compare while leaving the exact route conditions open."
+        ],
+        "intro": "The creator lists five endings for I Can Smell You From Here. Use that count to keep track of which outcomes you have seen, rather than treating it as a set of known route requirements. The available information does not provide a choice-by-choice answer sequence, so a checklist of specific replies would be guesswork."
+      },
+      {
+        "id": "avoid-replay-habits-that-make-results-hard-to-compare",
+        "heading": "Avoid Replay Habits That Make Results Hard to Compare",
+        "paragraphs": [
+          "On a replay, don’t advance past Idimya’s line just because the options look familiar. Read what she’s responding to before you confirm your answer. You may recognize the wording but have forgotten what you told her earlier, which makes it easy to misremember the exchange when you compare runs.",
+          "For input details, see the controls guide for the difference between advancing dialogue and confirming a reply, or for help using recent dialogue history."
+        ],
+        "intro": "If you changed several replies and got a different result, don’t credit the last reply just because it’s the easiest one to remember. You learned what happened with that combination of answers, not which individual reply made the difference. If the conversation takes a different turn and you can’t make the same choice as before, note where the two runs diverged instead of treating the later replies as direct matches."
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does idemia work in I Can Smell You From Here?",
+        "answer": "The search term appears to refer to Idimya. You progress through her scene by selecting dialogue replies, and choices across the conversation influence the outcome. A psychological evaluation appears after the run and offers another point of comparison."
+      },
+      {
+        "question": "Is idemia worth it in I Can Smell You From Here?",
+        "answer": "There is no separately documented stat or progression system tied to this term. If you mean Idimya’s date, the useful way to approach it is to read the conversation carefully and treat each completed run as a route you can compare."
+      },
+      {
+        "question": "What is the best idemia strategy in I Can Smell You From Here?",
+        "answer": "Use a first run as your baseline. Note the reply you want to revisit, then replay and change that answer while keeping earlier replies the same where possible. Compare the ending and psychological evaluation separately afterward."
+      },
+      {
+        "question": "When should you focus on idemia in I Can Smell You From Here?",
+        "answer": "Pay attention whenever a dialogue choice appears, especially when Idimya follows up on something already said. Reading the preceding exchange gives you context before confirming an answer and makes later route comparisons easier to interpret."
+      },
+      {
+        "question": "What mistakes do players make with idemia in I Can Smell You From Here?",
+        "answer": "Changing several answers in one replay makes it difficult to tell which decision contributed to a different result. Keep earlier replies consistent where possible, record the answer you changed, and note the ending separately from the evaluation."
+      }
+    ],
+    "relatedSlugs": [
+      "idimya",
+      "controls",
+      "guide"
+    ],
+    "lastReviewed": "2026-12-06",
+    "keywords": [
+      "idemia i can smell you from here"
+    ],
+    "primaryKeyword": "idemia i can smell you from here",
+    "secondaryKeywords": [],
+    "searchIntent": "Idemia matters in I Can Smell You From Here because it shapes how you progress. Below is how it works, the best way to use it, and the mistakes that slow players down.",
     "priority": "P2",
     "factsStatus": "verified"
   }
